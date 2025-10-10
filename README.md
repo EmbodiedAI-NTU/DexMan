@@ -42,4 +42,4 @@ This work was a collaborative effort with the following main contributions:
 
 - **Jhen Hsieh** ([@spen2005](https://github.com/spen2005)): Video-to-simulator pipeline design and implementation, RL training, and system integration  
 - **Kuan-Hsun Tu** ([@syun413](https://github.com/syun413)): Image to object mesh pipeline development, Any6d setup and experiments, pose estimation ablation studies, environments setup, website development, and manuscript preparation
-- **Kuo-Han Hung** ([@khhung1976](https://github.com/khhung1976)): Object selection and mesh generation pipeline, genesisIK testing, and manuscript preparation
+- **Kuo-Han Hung** ([@khhung-906](https://github.com/khhung-906)): Object selection and mesh generation pipeline, genesisIK testing, and manuscript preparation
