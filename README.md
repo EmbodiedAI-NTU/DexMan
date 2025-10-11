@@ -32,11 +32,6 @@ Some code and ideas in this project are adapted from the following excellent wor
 
 </details>
 
-## TODOs
-  - [ ] Release `Neural IK Tracker` for Fingers  
-  - [ ] Release `DexMan` RL Script in `IsaacGym` and `IsaacLab` 
-  - [ ] Release `video-to-simulator` Pipeline  
-
 ## Contributions
 This work was a collaborative effort with the following main contributions:
 
