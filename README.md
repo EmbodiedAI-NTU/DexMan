@@ -4,7 +4,7 @@
 [[paper]](https://arxiv.org/abs/2510) [[website]](https://dexman2026.github.io/) 
 
 ## 🙏 Acknowledgement
-Some code and ideas in this project are adapted from the following excellent works. I am grateful to their authors for making these resources available:
+Some code and ideas in this project are adapted from the following excellent works. We are grateful to their authors for making these resources available:
 
 <details>
 <summary><b>🔹 RL Training</b></summary>
