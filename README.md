@@ -1,7 +1,7 @@
 ## DexMan: Learning Bimanual Dexterous Manipulation from Human and Generated Videos
 ![teaser-1](https://github.com/user-attachments/assets/4327fa6a-732a-4bd9-88d2-8f41ecd23592)
 
-[[paper]](https://arxiv.org/abs/2510) [[website]](https://dexman2026.github.io/) 
+[[paper]](https://arxiv.org/abs/2510.08475) [[website]](https://dexman2026.github.io/) 
 
 ## 🙏 Acknowledgement
 Some code and ideas in this project are adapted from the following excellent works. We are grateful to their authors for making these resources available:
